@@ -818,7 +818,7 @@ func _refresh() -> void:
 		passive * income_mult
 	]
 
-	var progress := min(streak_clicks, 10)
+	var progress: int = mini(streak_clicks, 10)
 	streak_bar.value = progress
 
 	var streak_text := "СЕРИЯ: %d / 10" % progress
