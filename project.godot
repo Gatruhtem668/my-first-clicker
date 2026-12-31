@@ -1,16 +1,18 @@
-; My First Clicker — meme edition
+; 67 Clicker — Brainrot Edition
 config_version=5
 
 [application]
 config/name="67 Clicker: Brainrot Edition"
 run/main_scene="res://Main.tscn"
 config/features=PackedStringArray("4.4", "GL Compatibility")
+config/icon="res://icon.svg"
 
 [display]
-window/size/viewport_width=480
-window/size/viewport_height=960
-window/size/window_width_override=480
-window/size/window_height_override=960
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/size/window_width_override=960
+window/size/window_height_override=540
+window/handheld/orientation=0
 window/stretch/mode="canvas_items"
 
 [rendering]
